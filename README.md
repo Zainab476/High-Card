@@ -1,16 +1,30 @@
-# React + Vite
+# High Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, browser-based card game where players draw cards from a deck to compete for the highest value card. This repository was built as part of Assignment 4: High Card.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* **Deck Shuffling & Dealing:** Simulates standard playing cards with automated deck initialization and shuffling.
+* **Score & Win Logic:** Evaluates card values automatically to compare hands and announce round winners.
+* **Interactive Gameplay:** Simple draw/deal buttons with real-time UI status updates for scores and round results.
+* **Visual Card Displays:** Styled playing card UI elements for clear visibility during gameplay.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **HTML5:** Game layout, card containers, and interactive control buttons.
+* **CSS3:** Card styling, layout alignment, dynamic animations, and game board design.
+* **JavaScript (ES6+):** Game state management, deck arrays/objects, conditional win logic, and DOM interaction.
+
+---
+
+## Getting Started
+
+To play or run the game locally:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/Assignment4-HighCard.git](https://github.com/your-username/Assignment4-HighCard.git)
